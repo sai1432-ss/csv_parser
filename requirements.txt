@@ -1,0 +1,14 @@
+# Project: Custom CSV Parser
+# Python Version: 3.12.4
+#
+# Dependencies:
+# This project relies entirely on the Python Standard Library to ensure
+# all parsing logic is implemented from scratch without external helpers.
+#
+# Standard Libraries used:
+# - io (File stream handling)
+# - csv (Used only in benchmark.py for comparison)
+# - timeit (Performance measurement)
+# - os, random, string (Test data generation)
+#
+# No `pip install` commands are required.
